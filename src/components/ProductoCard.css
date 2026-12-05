@@ -1,0 +1,30 @@
+.producto-card {
+  background: #fffaf2;
+  border: 1px solid #ead8c1;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 8px rgba(93, 67, 45, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.producto-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(93, 67, 45, 0.12);
+}
+.producto-card h3 { margin-top: 0; color: #634832; font-size: 1.2rem; }
+.descripcion-corta { color: #68594a; font-size: 0.95rem; flex-grow: 1; }
+.precio-contenedor { display: flex; align-items: center; gap: 0.5rem; margin: 1rem 0; font-weight: bold; color: #a9552f; }
+.bandera { font-size: 1.2rem; }
+.btn-detalle {
+  background-color: #f2b183;
+  color: #49382d;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+.btn-detalle:hover { background-color: #e9a071; }

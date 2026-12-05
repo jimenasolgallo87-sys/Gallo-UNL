@@ -1,0 +1,16 @@
+.detalle-container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+.btn-volver {
+  background: none; border: none; color: #a9552f; font-weight: 600;
+  cursor: pointer; margin-bottom: 1rem; font-size: 1rem; padding: 0;
+}
+.btn-volver:hover { text-decoration: underline; }
+.detalle-card {
+  background: #fffaf2; border: 1px solid #ead8c1; border-radius: 8px;
+  padding: 2.5rem; box-shadow: 0 4px 8px rgba(93, 67, 45, 0.06);
+}
+.detalle-card h2 { margin-top: 0; color: #634832; font-size: 2rem; }
+.precio-contenedor.grande { font-size: 1.5rem; margin: 1.5rem 0; color: #a9552f; font-weight: bold; }
+.seccion-info { margin-top: 1.5rem; border-top: 1px solid #ead8c1; padding-top: 1rem; }
+.seccion-info h4 { color: #68594a; margin-bottom: 0.5rem; }
+.seccion-info p { color: #49382d; line-height: 1.6; }
+.error-container { text-align: center; margin-top: 4rem; }
