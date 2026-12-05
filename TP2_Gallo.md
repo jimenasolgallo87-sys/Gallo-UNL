@@ -47,8 +47,8 @@ El endpoint queda disponible en `http://localhost:3001/api/productos`. Para rest
 
 - **Backend en Render:** crear un Blueprint usando `render.yaml` o crear un Web Service Docker con raíz `backend`. Configurar `FRONTEND_ORIGIN` con el origen de Netlify/Vercel. Render puede desplegar automáticamente los cambios de `main`.
 - **Frontend en Netlify:** conectar el repositorio, usar `npm run build` y publicar `dist`. Definir la variable de entorno `VITE_API_URL` como la URL completa del backend terminada en `/api/productos` y volver a desplegar.
-- **GitHub Actions:** `.github/workflows/build-backend.yml` construye la imagen Docker en cada push a `main` que modifique el backend o el workflow. El pipeline construye la imagen, pero no la publica en un registry.
-- La rama `main`, la rama de feature y su merge deben realizarse en el repositorio GitHub; el tablero Kanban público también debe crearse desde una cuenta personal.
+- **GitHub Actions:** `.github/workflows/build-backend.yml` construye la imagen Docker en cada push a `main`. El pipeline construye la imagen, pero no la publica en un registry.
+- La rama `feature/backend-y-despliegue` ya fue unida a `main` mediante un merge commit en GitHub. Falta crear el tablero Kanban público.
 
 ## Kanban sugerido
 
@@ -58,7 +58,8 @@ Crear en Trello o GitHub Projects las columnas **Pendiente**, **En progreso** y 
 |---|---|
 | Crear endpoint de productos en el backend | Finalizada |
 | Conectar el catálogo del frontend con el endpoint | Finalizada |
-| Crear Dockerfile y validar la imagen | Finalizada (falta validar con Docker local) |
-| Configurar GitHub Actions y unir la rama de feature a `main` | Pendiente |
+| Crear Dockerfile y validar la imagen | Finalizada |
+| Configurar GitHub Actions y unir la rama de feature a `main` | Finalizada |
+| Crear tablero Kanban público con tareas y estados | Pendiente |
 | Publicar backend y frontend, y verificar la integración | Pendiente |
-| Completar README y preparar el ZIP de entrega | Finalizada |
+| Completar README y preparar el ZIP de entrega | En progreso (faltan los enlaces de publicación y del tablero) |
