@@ -1,0 +1,18 @@
+.catalogo-container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+.catalogo-container h2 { color: #634832; margin-bottom: 0.2rem; }
+.subtitulo { color: #786653; margin-bottom: 2rem; }
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.estado-catalogo { color: #634832; }
+.error-catalogo { color: #8b1e1e; }
+.error-catalogo button {
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 6px;
+  background: #634832;
+  color: #fff;
+  cursor: pointer;
+}
