@@ -1,0 +1,13 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f2c39f;
+  color: #49382d;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(93, 67, 45, 0.12);
+}
+.navbar-brand h1 { margin: 0; font-size: 1.5rem; }
+.tagline { font-size: 0.85rem; color: #624936; }
+.nav-link { color: #49382d; text-decoration: none; font-weight: 600; }
+.nav-link:hover { text-decoration: underline; }
