@@ -27,6 +27,11 @@ export function DetalleView() {
         Volver al catálogo
       </button>
       <article className="detalle-card">
+        <img
+          className="detalle-imagen"
+          src={producto.imagen}
+          alt={`Ilustración de ${producto.nombre}`}
+        />
         <h2>{producto.nombre}</h2>
         <p>{producto.descripcion}</p>
         <div className="precio-contenedor grande">

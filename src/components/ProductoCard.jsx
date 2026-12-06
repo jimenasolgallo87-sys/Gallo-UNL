@@ -12,6 +12,12 @@ export function ProductoCard({ producto }) {
 
   return (
     <div className="producto-card">
+      <img
+        className="producto-imagen"
+        src={producto.imagen}
+        alt={`Ilustración de ${producto.nombre}`}
+        loading="lazy"
+      />
       <h3>{producto.nombre}</h3>
       <p className="descripcion-corta">{producto.descripcion}</p>
       <div className="precio-contenedor">

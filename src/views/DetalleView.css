@@ -8,6 +8,15 @@
   background: #fffaf2; border: 1px solid #ead8c1; border-radius: 8px;
   padding: 2.5rem; box-shadow: 0 4px 8px rgba(93, 67, 45, 0.06);
 }
+.detalle-imagen {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  margin: 0 auto 1.5rem;
+  border-radius: 6px;
+  background: #f5e8d8;
+  object-fit: contain;
+}
 .detalle-card h2 { margin-top: 0; color: #634832; font-size: 2rem; }
 .precio-contenedor.grande { font-size: 1.5rem; margin: 1.5rem 0; color: #a9552f; font-weight: bold; }
 .seccion-info { margin-top: 1.5rem; border-top: 1px solid #ead8c1; padding-top: 1rem; }
