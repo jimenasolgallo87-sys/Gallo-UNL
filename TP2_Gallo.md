@@ -7,8 +7,6 @@
 - Repositorio GitHub: **https://github.com/jimenasolgallo87-sys/Gallo-UNL**
 - Tablero Kanban público: https://github.com/users/jimenasolgallo87-sys/projects/1/views/1?layout_template=board
 
-> Reemplazar los campos entre corchetes una vez creados y publicados los servicios.
-
 ## Ejecución local
 
 Requisitos: Node.js 20 o superior y npm.
@@ -23,14 +21,20 @@ Requisitos: Node.js 20 o superior y npm.
 
    El endpoint queda disponible en `http://localhost:3001/api/productos`.
 
-2. En otra terminal, desde la raíz del proyecto:
+2. En otra terminal, desde la raíz del proyecto, copiar la configuración local:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+   Luego, iniciar el frontend:
 
    ```bash
    npm install
    npm run dev
    ```
 
-   Abrir la URL que muestra Vite. El proxy de desarrollo conecta `/api` con el backend local.
+   `VITE_API_URL` apunta al backend local. Abrir la URL que muestra Vite.
 
 ## Docker
 
@@ -48,18 +52,16 @@ El endpoint queda disponible en `http://localhost:3001/api/productos`. Para rest
 - **Backend en Render:** crear un Blueprint usando `render.yaml` o crear un Web Service Docker con raíz `backend`. Configurar `FRONTEND_ORIGIN` con el origen de Netlify/Vercel. Render puede desplegar automáticamente los cambios de `main`.
 - **Frontend en Netlify:** conectar el repositorio, usar `npm run build` y publicar `dist`. Definir la variable de entorno `VITE_API_URL` como la URL completa del backend terminada en `/api/productos` y volver a desplegar.
 - **GitHub Actions:** `.github/workflows/build-backend.yml` construye la imagen Docker en cada push a `main`. El pipeline construye la imagen, pero no la publica en un registry.
-- La rama `feature/backend-y-despliegue` ya fue unida a `main` mediante un merge commit en GitHub. Falta crear el tablero Kanban público.
+- La rama `feature/backend-y-despliegue` ya fue unida a `main` mediante un merge commit en GitHub.
 
-## Kanban sugerido
+## Tablero Kanban
 
-Crear en Trello o GitHub Projects las columnas **Pendiente**, **En progreso** y **Finalizada**, y distribuir al menos estas tareas:
+El tablero público de GitHub Projects contiene estas tareas y estados:
 
-| Tarea | Estado sugerido |
+| Tarea | Estado actual |
 |---|---|
-| Crear endpoint de productos en el backend | Finalizada |
-| Conectar el catálogo del frontend con el endpoint | Finalizada |
-| Crear Dockerfile y validar la imagen | Finalizada |
-| Configurar GitHub Actions y unir la rama de feature a `main` | Finalizada |
-| Crear tablero Kanban público con tareas y estados | Pendiente |
-| Publicar backend y frontend, y verificar la integración | Pendiente |
-| Completar README y preparar el ZIP de entrega | En progreso (faltan los enlaces de publicación y del tablero) |
+| Crear API de productos | Finalizada |
+| Conectar catálogo al backend | Finalizada |
+| Configurar Docker, GitHub Actions y merge a `main` | Finalizada |
+| Verificar despliegue público y navegación del catálogo | En progreso |
+| Preparar y subir el ZIP final a la plataforma | Pendiente |

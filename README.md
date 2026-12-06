@@ -24,14 +24,20 @@ npm run dev
 
 El endpoint queda disponible en `http://localhost:3001/api/productos`.
 
-En otra terminal, desde la raíz del proyecto, iniciar el frontend:
+En otra terminal, desde la raíz del proyecto, crear el archivo `.env` a partir del ejemplo:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Después, iniciar el frontend:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abrir la dirección que muestra Vite. El proxy de desarrollo conecta `/api` con el backend local.
+La variable `VITE_API_URL` del ejemplo apunta al backend local. Abrir la dirección que muestra Vite.
 
 ## Docker
 
@@ -49,5 +55,3 @@ El endpoint queda disponible en `http://localhost:3001/api/productos`.
 - **Render:** conectar el repositorio y desplegar el servicio Docker con raíz `backend` (o usar `render.yaml`). Configurar `FRONTEND_ORIGIN` con el origen público de Netlify.
 - **Netlify:** conectar el repositorio, usar `npm run build`, publicar `dist` y definir `VITE_API_URL` como la URL completa de Render terminada en `/api/productos`.
 - **GitHub Actions:** `.github/workflows/build-backend.yml` construye la imagen Docker en cada push a `main`. El workflow valida la construcción, pero no publica la imagen en un registry.
-
-Completar los enlaces de frontend, backend y tablero una vez que esos servicios estén publicados.
