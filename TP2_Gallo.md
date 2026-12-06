@@ -5,7 +5,7 @@
 - Frontend publicado: https://gallo-unl.netlify.app/
 - Endpoint del backend: https://gallo-unl.onrender.com/api/productos
 - Repositorio GitHub: **https://github.com/jimenasolgallo87-sys/Gallo-UNL**
-- Tablero Kanban público: **[completar URL del tablero]**
+- Tablero Kanban público: https://github.com/users/jimenasolgallo87-sys/projects/1/views/1?layout_template=board
 
 > Reemplazar los campos entre corchetes una vez creados y publicados los servicios.
 
