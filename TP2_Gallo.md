@@ -2,8 +2,8 @@
 
 ## Enlaces de entrega
 
-- Frontend publicado: **[completar URL de Netlify o Vercel]**
-- Endpoint del backend: **[completar URL pública]/api/productos**
+- Frontend publicado: https://gallo-unl.netlify.app/
+- Endpoint del backend: https://gallo-unl.onrender.com/api/productos
 - Repositorio GitHub: **https://github.com/jimenasolgallo87-sys/Gallo-UNL**
 - Tablero Kanban público: **[completar URL del tablero]**
 

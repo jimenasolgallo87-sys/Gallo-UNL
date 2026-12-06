@@ -2,8 +2,8 @@
 
 ## Enlaces de entrega
 
-- Frontend publicado: **pendiente de publicar en Netlify**
-- Endpoint del backend: **pendiente de publicar en Render** (`/api/productos`)
+- Frontend publicado: https://gallo-unl.netlify.app/
+- Endpoint del backend: https://gallo-unl.onrender.com/api/productos
 - Repositorio GitHub: https://github.com/jimenasolgallo87-sys/Gallo-UNL
 - Tablero Kanban público: **pendiente de crear**
 

@@ -11,7 +11,9 @@ export function CatalogoView() {
 
   useEffect(() => {
     const controller = new AbortController();
-    const apiUrl = import.meta.env.VITE_API_URL || '/api/productos';
+    const apiUrl =
+      import.meta.env.VITE_API_URL ||
+      'https://gallo-unl.onrender.com/api/productos';
 
     async function cargarProductos() {
       setCargando(true);
